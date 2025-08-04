@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación Personal - Diego Cifuentes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: #111111;
+    }
+
+    header, nav, main, section, article, aside, footer {
+      padding: 20px;
+      margin: 0 auto;
+      max-width: 800px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #007BFF;
+    }
+
+    nav a:focus, nav a:hover {
+      text-decoration: underline;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #666;
+      border-top: 1px solid #ccc;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado principal del sitio -->
+  <header>
+    <h1>Diego Cifuentes</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Sección de presentación -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy estudiante de Ingenieria en Software con interés en identidad visual, branding y medios digitales. Me apasiona combinar creatividad y funcionalidad en mis proyectos.</p>
+      <img src="assets/foto_perfil.jpeg" alt="Retrato de Diego Cifuentes con fondo neutro">
+    </section>
+
+    <!-- Sección de proyectos con artículos -->
+    <section id="proyectos">
+      <h2>Proyectos destacados</h2>
+
+      <article>
+        <h3>Identidad Visual - Café Aurora</h3>
+        <p>Diseño de marca para una cafetería con enfoque artesanal. Incluye logotipo, paleta de color y mockups publicitarios.</p>
+      </article>
+
+      <article>
+        <h3>Infografía interactiva</h3>
+        <p>Desarrollada para una campaña ambiental, con elementos visuales accesibles y responsivos.</p>
+      </article>
+
+    </section>
+
+    <!-- Información adicional en aside -->
+    <aside>
+      <p><strong>Dato extra:</strong> También tengo conocimientos en edición de video y modelado 3D básico.</p>
+    </aside>
+
+    <!-- Sección de contacto con formulario accesible -->
+    <section id="contacto">
+      <h2>Contáctame</h2>
+      <form>
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo"><br><br>
+
+        <button type="submit" aria-label="Enviar formulario de contacto">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Diego Cifuentes. Página web creada como ejercicio académico.</p>
+  </footer>
+
+</body>
+</html>
